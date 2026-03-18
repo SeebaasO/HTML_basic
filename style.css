@@ -1,0 +1,118 @@
+/* Estilos globales para ejercicios 1..5 */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #111;
+    background-color: #f5f5f5;
+}
+
+.header {
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.header .badge {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    margin-right: 10px;
+}
+
+.header span {
+    vertical-align: middle;
+}
+
+.container {
+    max-width: 860px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, .1);
+}
+
+h1 {
+    margin-top: 0;
+}
+
+p {
+    font-size: 1.2rem;
+    line-height: 1.5;
+}
+
+ul {
+    margin-top: 1rem;
+    padding-left: 1.5rem;
+    font-size: 1.2rem;
+}
+
+li {
+    margin: .4rem 0;
+}
+
+.logo {
+    max-width: 200px;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.box {
+    background-color: #808080;
+    border: 2px solid #000;
+    padding: 15px;
+    color: #111;
+}
+
+/* Ejercicio 1 ajustes específicos */
+.ej1-body {
+    background-color: #f8f9fa;
+    color: #222;
+}
+
+.ej1-header {
+    background-color: #212529;
+}
+
+.ej1-badge {
+    background-color: #d20f4b;
+}
+
+.ej1-container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, .08);
+    border-radius: 6px;
+}
+
+/* Ejercicio 2 ajustes */
+.ej2-header {
+    background-color: #07a659;
+}
+
+/* Ejercicio 3 ajustes */
+.ej3-body {
+    background-color: #9be0f5;
+}
+
+.ej3-title {
+    color: #db1414;
+    font-size: 3rem;
+}
+
+.ej3-paragraph {
+    font-size: 20px;
+}
+
+/* Ejercicio 4 ajustes */
+.ej4-header {
+    background-color: #6a00ff;
+}
+
+/* Ejercicio 5 ajustes */
+.ej5-header {
+    background-color: #2f2f2f;
+}
